@@ -1,0 +1,236 @@
+       
+        body{
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
+        }
+        h1{
+            text-align: center;
+        }
+        .item3{
+            position: absolute;
+            left: 90px;
+            bottom: 330px;
+        }
+        .item4{
+            position: absolute;
+            left: 360px;
+            bottom: 330px;
+        }
+        .item5{
+            position: absolute;
+            left: 630px;
+            bottom: 330px;
+        }
+        .item6{
+            position: absolute;
+            left: 900px;
+            bottom: 330px;
+        }
+        .item7{
+            position: absolute;
+            left: 1170px;
+            bottom: 330px;  
+        }
+        .item8{
+            position: absolute;
+            left: 70px;
+            bottom: -30px;
+        }
+        .item9{
+            position: absolute;
+            left: 360px;
+            bottom: -30px;
+        }
+        .item10{
+            position: absolute;
+            left: 630px;
+            bottom: -30px;
+        }
+        .item11{
+            position: absolute;
+            left: 920px;
+            bottom: -30px;
+        }
+        .item12{
+            position: absolute;
+            left: 1270px;
+            bottom:-30px;
+        }
+        .item13{
+            position: absolute;
+            left: 90px;
+            bottom: -390px;
+        }
+        .item14{
+            position: absolute;
+            left: 360px;
+            bottom: -390px;
+        }
+        .item15{
+            position: absolute;
+            left: 630px;
+            bottom: -390px;
+        }
+        .item16{
+            position: absolute;
+            left: 920px;
+            bottom: -390px;
+        }
+        .item17{
+            position: absolute;
+            left: 1170px;
+            bottom: -390px;
+        }
+        .one{
+            position: absolute;
+            left: 180px;
+            bottom: 350px;
+        }
+        .two{
+            position: absolute;
+            left: 450px;
+            bottom: 350px;
+        }
+        .three{
+            position: absolute;
+            left: 750px;
+            bottom: 350px;
+        }
+        .four{
+            position: absolute;
+            left: 1000px;
+            bottom: 350px;
+        }
+        .five{
+            position: absolute;
+            left: 1300px;
+            bottom: 350px;
+        }
+        .i{
+             position: absolute;
+            left: 250px;
+            bottom: -10px;
+        }
+        .ii{
+            position: absolute;
+            left: 520px;
+            bottom: -10px;
+        }
+        .iii{
+            position: absolute;
+            left: 760px;
+            bottom: -10px;
+        }
+        .iv{
+            position: absolute;
+            left: 1100px;
+            bottom: -10px;
+        }
+        .v{
+            position: absolute;
+            left: 1400px;
+            bottom: -10px;
+        } 
+        .vi {
+            position: absolute;
+            left: 250px;
+            bottom: -370px;
+        }
+        .vii{
+            position: absolute;
+            left: 500px;
+            bottom: -370px;
+        }
+        .viii{
+            position: absolute;
+            left: 730px;
+            bottom: -370px;
+        }
+        .ix{
+            position: absolute;
+            left: 1040px;
+            bottom: -370px;
+        } 
+        .x{
+            position: absolute;
+            left: 1310px;
+            bottom: -370px;    
+        }
+        .a{
+           position: absolute;
+           left:50px;
+           bottom:350px;
+        }
+        .b{
+           position: absolute;
+           left:330px;
+           bottom:350px;
+        }
+        .c{
+           position: absolute;
+           left:600px;
+           bottom:350px;
+        }
+        
+        .d{
+           position: absolute;
+           left:870px;
+           bottom:350px;
+        }
+        .e{
+           position: absolute;
+           left:1130px;
+           bottom:350px;
+        }
+        .f{
+          position: absolute;
+            left: 30px;
+            bottom: -10px;
+        }
+        .g{
+         position: absolute;
+            left: 330px;
+            bottom: -10px;
+        }
+        .h{
+          position: absolute;
+            left: 600px;
+            bottom: -10px;
+        }
+        .j{
+           position: absolute;
+            left: 900px;
+            bottom: -10px;
+        }
+        .k{
+           position: absolute;
+            left: 1250px;
+            bottom: -10px;
+        }
+        .l{
+           position: absolute;
+            left: 70px;
+            bottom: -370px;
+        }
+        .m{
+           position: absolute;
+            left: 330px;
+            bottom: -370px;
+        }
+        .n{
+           position: absolute;
+            left: 590px;
+            bottom: -370px;
+        }
+        .o{
+           position: absolute;
+            left: 870px;
+            bottom: -370px;
+        }
+        .p{
+            position: absolute;
+            left: 1130px;
+            bottom: -370px;
+        
+        }
+        
+    
